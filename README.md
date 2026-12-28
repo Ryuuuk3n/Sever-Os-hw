@@ -13,6 +13,7 @@
 | DHCP | DHCP Server Setup | [View DHCP](./dhcp/) |
 | Lab 5 | HTTP Web Proxy Server | [View Lab 5](./lab5/) |
 | Lab 11 | Reading and Reasoning About Cron | [View Lab 11](./lab11/) |
+| Lab 12 | Sever0s exercises | [View Lab 11](./lab12/) |
 | Lab 13 | Firewall and Server Security | [View Lab 13](./lab13/) |
 
 ## Submission notes
